@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/how-to-play-games.html
 - Published: 2026-11-17T21:07:17.917Z
-- Updated: 2026-12-04T10:11:37.829Z
+- Updated: 2026-12-04T10:14:22.160Z
 - Description: This is a short overview of common commands for people that only know the C64 (and other Commodore computers) and want to try out other…
 - Author: Boris Schneider-Johne
 
@@ -20,7 +20,7 @@ On [https://github.com/johansmolinski/Megamiga](https://github.com/johansmolinsk
 
 [https://files.mega65.org?id=193be07e-b206-4d79-b5ab-f5b50e34e9a6](https://files.mega65.org/?id=193be07e-b206-4d79-b5ab-f5b50e34e9a6)
 
-Full instructions in a PDF are available [here](MEGA65 SD Card Backup & Reformat Guide.pdf).
+Full instructions in a PDF are available [here](https://github.com/Kugelblitz360/m65-altcores/blob/main/MEGA65%20SD%20Card%20Backup%20%26%20Reformat%20Guide.pdf).
 
 ## Amstrad / Schneider CPC
 
