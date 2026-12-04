@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/how-to-play-games.html
 - Published: 2026-11-17T21:07:17.917Z
-- Updated: 2026-12-04T10:14:22.160Z
+- Updated: 2026-12-04T10:18:30.274Z
 - Description: This is a short overview of common commands for people that only know the C64 (and other Commodore computers) and want to try out other…
 - Author: Boris Schneider-Johne
 
@@ -16,7 +16,7 @@ The current version of the **main** Amiga 500 Core does only support disks and n
 
 ### The Megamiga fork
 
-On [https://github.com/johansmolinski/Megamiga](https://github.com/johansmolinski/Megamiga) you can find a fork of the Amiga 500 Core that will only work on **R6** machines, but adds emulation of the Amiga 600 and the Amiga 1200, including hard drive support. If you can supply the unencrypted Amiga 1200 Kickstart 3.10 (MD5: 646773759326fbac3b2311fd8c8793ee) you can run the full AmigaVision image for MiSTER (10 GB size) by reformatting an SD card and adding it as a 3rd partition. You can use a tool that can be found on the Filehost:
+On [https://github.com/johansmolinski/Megamiga](https://github.com/johansmolinski/Megamiga) you can find a fork of the Amiga 500 Core that adds emulation of the Amiga 600 and the Amiga 1200, including hard drive support. If you can supply the unencrypted Amiga 1200 Kickstart 3.10 (MD5: 646773759326fbac3b2311fd8c8793ee) you can run the full AmigaVision image for MiSTER (10 GB size) by reformatting an SD card and adding it as a 3rd partition. You can use a tool that can be found on the Filehost:
 
 [https://files.mega65.org?id=193be07e-b206-4d79-b5ab-f5b50e34e9a6](https://files.mega65.org/?id=193be07e-b206-4d79-b5ab-f5b50e34e9a6)
 
@@ -58,7 +58,7 @@ When you are ONLY using an analog monitor and not HDMI output, please press SPAC
 
 ### File formats
 
-You need to get games either as `.atr` or as`.xex` files. Other formats (especially cartridges) are not supported currently.
+You need to get games either as `.atr` or as`.xex` files. You can also use many cartridges stores as `.crt` files, some newer homebrew additions will not work.
 
 ### Loading from disks (.atr)
 

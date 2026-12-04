@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/
 - Published: 2024-07-19T10:22:00.000Z
-- Updated: 2026-11-30T13:28:43.227Z
+- Updated: 2026-12-04T10:16:24.679Z
 - Description: This list is up-to-date until November 30th 2026. It will be updated roughly once per week. Please send updates via Email to boris@dreisechzig.net. The following…
 - Author: Boris Schneider-Johne
 
