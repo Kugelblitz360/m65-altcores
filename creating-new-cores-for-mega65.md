@@ -1,3 +1,11 @@
+# Creating new Cores for MEGA65
+
+- URL: https://kugelblitz360.github.io/m65-altcores/creating-new-cores-for-mega65.html
+- Published: 2024-07-22T10:52:07.643Z
+- Updated: 2024-07-26T07:51:47.598Z
+- Description: How can I create an alternative MEGA65 core? The MEGA65 team welcomes any additional Cores. Fortunately for just about every retro home computer or video…
+- Author: Boris Schneider-Johne
+
 ## How can I create an alternative MEGA65 core?
 
 The MEGA65 team welcomes any additional Cores. Fortunately for just about every retro home computer or video game console most of the work has already been done by the MiSTer community.
@@ -10,4 +18,3 @@ To make your life easier, the [MiSTer2MEGA65 Framework](https://github.com/sy200
 The [MiSTer2MEGA65 Wiki](https://github.com/sy2002/MiSTer2MEGA65/wiki) offers a tutorial and all the information you need to successfully contribute to MEGA65's growing library of cores. 
 
 Last but not least there is a friendly MEGA65 community on Discord. If you are new to porting Cores or to FPGA development in general, don't hesitate to join our [#learn-fpga-dev channel on Discord](https://discord.com/channels/719326990221574164/1057791653517209601).
-

@@ -1,3 +1,11 @@
+# How to use Alternative Cores
+
+- URL: https://kugelblitz360.github.io/m65-altcores/how-to-use-alternative-cores.html
+- Published: 2024-07-22T10:48:41.506Z
+- Updated: 2024-07-26T06:47:37.574Z
+- Description: How do I install an alternative MEGA65 core? If you hate reading, watch this great video tutorial on YouTube from Oliver Graf. More info can…
+- Author: Boris Schneider-Johne
+
 ## How do I install an alternative MEGA65 core?
 
 If you hate reading, watch this [great video tutorial on YouTube](https://youtu.be/6ZcUFY77o3A) from Oliver Graf.

@@ -1,6 +1,19 @@
+# Game Console Cores
+
+- URL: https://kugelblitz360.github.io/m65-altcores/game-console-cores.html
+- Published: 2024-07-23T09:27:18.087Z
+- Updated: 2026-11-30T13:31:00.519Z
+- Description: Cores Available for all MEGA65 Atari 7800 / 2600 https://github.com/Mikey351AU/Atari7800\_MEGA65/releases This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems. Details…
+- Author: Boris Schneider-Johne
+
 # Cores Available for all MEGA65
 
-Currently no Core for Game Consoles is available for the R6 models.
+## Atari 7800 / 2600
+
+https://github.com/Mikey351AU/Atari7800_MEGA65/releases
+
+This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems. Details following soon.
+
 
 # Cores Available for R3 models of MEGA65
 
@@ -25,4 +38,3 @@ https://github.com/sy2002/gbc4mega65/blob/master/README.md
 The Core can be downloaded here:
 
 https://files.mega65.org/?id=03b68172-d6ff-49f0-971e-15bea2c6ad9a
-
