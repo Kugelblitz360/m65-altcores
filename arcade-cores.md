@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/arcade-cores.html
 - Published: 2024-07-22T11:31:07.484Z
-- Updated: 2026-12-04T10:09:24.361Z
+- Updated: 2026-12-05T09:49:00.855Z
 - Description: The MEGA65 can also be turned into an arcade game machine. As many early arcade games rely on fast reaction times, an FPGA-based recreation is…
 - Author: Boris Schneider-Johne
 
@@ -36,11 +36,12 @@ Some Arcade Machine Cores support “DIP Switches”. This refers to the switche
 | [Gunsmoke](https://en.wikipedia.org/wiki/Gun.Smoke) | [Github](https://github.com/sho3string/Gunsmoke_MEGA65_r3_r6) |  |
 | [Gyruss](https://en.wikipedia.org/wiki/Gyruss) | [Github](https://github.com/sho3string/GyrussMEGA65_R3_R6) |  |
 | [Mr. Do!](https://en.wikipedia.org/wiki/Mr._Do!) | [Github](https://github.com/sho3string/MrDO_MEGA65_r3_r6) |  |
+| [Out Run](https://en.wikipedia.org/wiki/Out_Run) | [Github](https://github.com/sho3string/Outrun_MEGA65_r3_r6) |  |
 | [Pac-Land](https://en.wikipedia.org/wiki/Pac-Land) | [Github](https://github.com/sho3string/Pacland_MEGA65_r3_r6) |  |
 | [Psycho-Nics Oscar](https://en.wikipedia.org/wiki/Psycho-Nics_Oscar) | [Github](https://github.com/sho3string/PsychoNicsOscar_MEGA65_r3_r6) |  |
 | [Rush'n Attack](https://en.wikipedia.org/wiki/Rush%27n_Attack) | [Github](https://github.com/sho3string/RushnAttackMEGA65_r3_r6) | also known as "Green Beret" |
 | [Sega System 1](https://www.system16.com/hardware.php?id=693) | [Github](https://github.com/sho3string/SEGASYS1MEGA65_r3) | Choplifter, Pitfall II, Up'n'down, Wonderboy, Wonderboy in Monsterland |
 | [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) | [Filehost](https://files.mega65.org?id=86e35b07-d472-4b85-ad22-fbf9762df294) |  |
 | [Stargate](https://en.wikipedia.org/wiki/Stargate_(1981_video_game)) | [Github](https://github.com/sho3string/StargateMEGA65_R3_R6) |  |
-| [Terraforce](https://en.wikipedia.org/wiki/Terra_Force) | [Github](https://github.com/sho3string/TerraForce_MEGA65_r3_r6) |  |
+| [Terra Force](https://en.wikipedia.org/wiki/Terra_Force) | [Github](https://github.com/sho3string/TerraForce_MEGA65_r3_r6) |  |
 | [Xevious](https://en.wikipedia.org/wiki/Xevious) | [Github](https://github.com/sho3string/XeviousMEGA65) | R3 only, ported to R6 [here](https://github.com/rjaremczak/xevious_mega65_r6) |
