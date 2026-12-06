@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/arcade-cores.html
 - Published: 2024-07-22T11:31:07.484Z
-- Updated: 2026-12-05T09:49:00.855Z
+- Updated: 2026-12-06T12:46:08.623Z
 - Description: The MEGA65 can also be turned into an arcade game machine. As many early arcade games rely on fast reaction times, an FPGA-based recreation is…
 - Author: Boris Schneider-Johne
 
@@ -36,7 +36,7 @@ Some Arcade Machine Cores support “DIP Switches”. This refers to the switche
 | [Gunsmoke](https://en.wikipedia.org/wiki/Gun.Smoke) | [Github](https://github.com/sho3string/Gunsmoke_MEGA65_r3_r6) |  |
 | [Gyruss](https://en.wikipedia.org/wiki/Gyruss) | [Github](https://github.com/sho3string/GyrussMEGA65_R3_R6) |  |
 | [Mr. Do!](https://en.wikipedia.org/wiki/Mr._Do!) | [Github](https://github.com/sho3string/MrDO_MEGA65_r3_r6) |  |
-| [Out Run](https://en.wikipedia.org/wiki/Out_Run) | [Github](https://github.com/sho3string/Outrun_MEGA65_r3_r6) |  |
+| [Out Run](https://en.wikipedia.org/wiki/Out_Run) | [Github](https://github.com/sho3string/Outrun_MEGA65_r3_r6) | Supports paddles (Atari and Commdore) |
 | [Pac-Land](https://en.wikipedia.org/wiki/Pac-Land) | [Github](https://github.com/sho3string/Pacland_MEGA65_r3_r6) |  |
 | [Psycho-Nics Oscar](https://en.wikipedia.org/wiki/Psycho-Nics_Oscar) | [Github](https://github.com/sho3string/PsychoNicsOscar_MEGA65_r3_r6) |  |
 | [Rush'n Attack](https://en.wikipedia.org/wiki/Rush%27n_Attack) | [Github](https://github.com/sho3string/RushnAttackMEGA65_r3_r6) | also known as "Green Beret" |
