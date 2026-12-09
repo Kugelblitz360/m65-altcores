@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/how-to-play-games.html
 - Published: 2026-11-17T21:07:17.917Z
-- Updated: 2026-12-04T10:18:30.274Z
+- Updated: 2026-12-09T20:23:33.186Z
 - Description: This is a short overview of common commands for people that only know the C64 (and other Commodore computers) and want to try out other…
 - Author: Boris Schneider-Johne
 
@@ -99,3 +99,7 @@ While the Core does support an Amiga-type mouse, you can also move the moue curs
 ### Good to know
 
 The current version of the Core can only load Cartridge files. Disk and Tape support is coming. Only MSX-1 cartridges work; games designed for MSX-2 will not work.
+
+## Sharp X68000
+
+This Computer was home to some of the best Arcade conversions done in Japan. The best way to play games is to get a software collection of `.hdf` files, which are harddisk images with one game pre-installed, as these will autoboot and require no disk changes.
