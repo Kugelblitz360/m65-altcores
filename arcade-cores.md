@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/arcade-cores.html
 - Published: 2024-07-22T11:31:07.484Z
-- Updated: 2026-12-06T12:46:08.623Z
+- Updated: 2026-12-09T20:09:40.071Z
 - Description: The MEGA65 can also be turned into an arcade game machine. As many early arcade games rely on fast reaction times, an FPGA-based recreation is…
 - Author: Boris Schneider-Johne
 
@@ -44,4 +44,5 @@ Some Arcade Machine Cores support “DIP Switches”. This refers to the switche
 | [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) | [Filehost](https://files.mega65.org?id=86e35b07-d472-4b85-ad22-fbf9762df294) |  |
 | [Stargate](https://en.wikipedia.org/wiki/Stargate_(1981_video_game)) | [Github](https://github.com/sho3string/StargateMEGA65_R3_R6) |  |
 | [Terra Force](https://en.wikipedia.org/wiki/Terra_Force) | [Github](https://github.com/sho3string/TerraForce_MEGA65_r3_r6) |  |
+| [Time Pilot](https://en.wikipedia.org/wiki/Time_Pilot) | [Filehost](https://files.mega65.org?id=062663a5-5e3b-453c-930b-d650bb49fe93) | Follow the instructions in the ZIP file |
 | [Xevious](https://en.wikipedia.org/wiki/Xevious) | [Github](https://github.com/sho3string/XeviousMEGA65) | R3 only, ported to R6 [here](https://github.com/rjaremczak/xevious_mega65_r6) |
