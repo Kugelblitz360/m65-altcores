@@ -2,23 +2,19 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/game-console-cores.html
 - Published: 2024-07-23T09:27:18.087Z
-- Updated: 2026-12-09T20:15:35.594Z
-- Description: Cores Available for all MEGA65 models Atari 7800 / 2600 https://github.com/Mikey351AU/Atari7800\_MEGA65/releases This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems.
+- Updated: 2026-12-10T22:09:14.346Z
+- Description: Atari 7800 / 2600 https://en.wikipedia.org/wiki/Atari\_7800 This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems. https://github.com/Mikey351AU/Atari7800\_MEGA65/releases Supports joysticks and paddles, has…
 - Author: Boris Schneider-Johne
-
-# Cores Available for all MEGA65 models
 
 ## Atari 7800 / 2600
 
-https://github.com/Mikey351AU/Atari7800_MEGA65/releases
+https://en.wikipedia.org/wiki/Atari_7800
 
 This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems.
 
-https://en.wikipedia.org/wiki/Atari_7800
+https://github.com/Mikey351AU/Atari7800_MEGA65/releases
 
 Supports joysticks and paddles, has issues with CRT displays when the menu is opened. 7600 games require a BIOS file that is not included. Search the Internet for 7800 BIOS (U).rom.
-
-# Cores Available for R3 models of MEGA65
 
 ## Game Boy / Game Boy Color
 
@@ -32,7 +28,7 @@ The Core can load ROM files for the Game Boy and Game Boy Color. It features an 
 	
 For further instructions please read:
 
-https://github.com/sy2002/gbc4mega65/blob/master/README.md
+https://tinyurl.com/gbc4mega65
 
 The Core can be downloaded here:
 
