@@ -2,11 +2,11 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/
 - Published: 2024-07-19T10:22:00.000Z
-- Updated: 2026-12-13T22:24:00.095Z
-- Description: This list is up-to-date until November 30th 2026. It will be updated roughly once per week. Please send updates via Email to boris@dreisechzig.net. The following…
+- Updated: 2026-12-14T23:02:39.421Z
+- Description: This list is up-to-date until December 12th 2026. It will be updated roughly once per week. Please send updates via Email to boris@dreisechzig.net. The following…
 - Author: Boris Schneider-Johne
 
-This list is up-to-date until November 30th 2026. It will be updated roughly once per week. Please send updates via Email to [boris@dreisechzig.net](mailto:boris@dreisechzig.net).
+This list is up-to-date until December 12th 2026. It will be updated roughly once per week. Please send updates via Email to [boris@dreisechzig.net](mailto:boris@dreisechzig.net).
 
 ## Stable Computer Core releases
 
@@ -38,7 +38,7 @@ Expect errors, missing menu items or other strange effects. Please test and post
 
 | Home Computer System | Major Link | Extra Link | Comments |
 |---|---|---|---|
-| 486 (Intel 80486 based PC) | [Releases](https://github.com/TiwazM/z486MEGA65/releases) | [Discord](https://discord.com/channels/719326990221574164/1565889512846921859) | **Currently only for R6 machines.** Complete 486-PC with Win95 capability, still in early Beta |
+| 486 (Intel 80486 based PC) | [Releases](https://github.com/TiwazM/z486MEGA65/releases) | [Discord](https://discord.com/channels/719326990221574164/1565889512846921859) | **Only for R6 machines.** Complete 486-PC with Win95/98 capability, still in Beta but very functional |
 | Amiga 600 / 1200 | [Releases](https://github.com/johansmolinski/Megamiga/releases) | [Discord](https://discord.com/channels/719326990221574164/1559245451386167386) | **0.7 currently only for R3, 0.64 and others for R6 only.** Adds OCS and AGA as well as harddrive emulation and Ethernet support. **NEEDS testing** |
 | Amstrad PCW (Joyce) | [Filehost](https://files.mega65.org/?id=ec23a68a-2291-4c0a-af89-4a89cec77311) | _n/a_ | No sources, no forums, so treat with caution, this is both untested and unsupported |
 | Apple Macintosh | _n/a_ | [Discord](https://discord.com/channels/719326990221574164/1564342312233082890) | Early stages |
@@ -47,6 +47,7 @@ Expect errors, missing menu items or other strange effects. Please test and post
 | C64 (V6 Beta) | [Docs](https://kugelblitz360.github.io/C64MEGA65DOCS/alphasix.html) | [Issues](https://github.com/MJoergen/C64MEGA65/issues) | Test Version of updated C64 Core with features like Turbo, NTSC, 1581, disk drive support, enhanced compatibility, etc. |
 | Commodore PC10 | [Release](https://github.com/johansmolinski/pc10-iii/releases) | [Discord](https://discord.com/channels/719326990221574164/1564232130924642425) | Commodore PC-XT clone, Core looks complete, **NEEDS testing** |
 | MSX1 | [Discord](https://discord.com/channels/719326990221574164/1534194620911587349/1534194875560366201) | [Issues](https://github.com/piso77/MSX1-MEGA65/issues) | Runs MSX1 cartridges (NOT disks or tapes), **NEEDS testing** |
+| Oric-1 / Oric Atmos | [Discord](https://discord.com/channels/719326990221574164/1581073662105227265) | [Issues](https://github.com/dfernande132/Oric65/issues) | Feature complete, **WANTS testing** |
 | Sharp X68000 | [Release](https://github.com/johansmolinski/MegaX/releases) | [Discord](https://discord.com/channels/719326990221574164/1564739186823663797) | Japanese Computer with many good Arcade games, **NEEDS testing** |
 | Sinclair QL | [Release](https://github.com/dfernande132/QL4M65/releases) | [Discord](https://discord.com/channels/719326990221574164/1533550109449650277) | Functional Sinclair QL Core, updated on Github, not Filehost |
 | TRS-80 | [Filehost](https://files.mega65.org/?id=c92b9c90-ac15-4f3b-a0dc-042aeed3b8a0) | [Discord](https://discord.com/channels/719326990221574164/1555600426697625610) | Very untested, no source published |
