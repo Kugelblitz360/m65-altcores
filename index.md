@@ -2,11 +2,11 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/
 - Published: 2024-07-19T10:22:00.000Z
-- Updated: 2026-12-14T23:02:39.421Z
-- Description: This list is up-to-date until December 12th 2026. It will be updated roughly once per week. Please send updates via Email to boris@dreisechzig.net. The following…
+- Updated: 2026-12-16T22:05:15.615Z
+- Description: This list is up-to-date until December 16th 2026. It will be updated roughly once per week. Please send updates via Email to boris@dreisechzig.net. The following…
 - Author: Boris Schneider-Johne
 
-This list is up-to-date until December 12th 2026. It will be updated roughly once per week. Please send updates via Email to [boris@dreisechzig.net](mailto:boris@dreisechzig.net).
+This list is up-to-date until December 16th 2026. It will be updated roughly once per week. Please send updates via Email to [boris@dreisechzig.net](mailto:boris@dreisechzig.net).
 
 ## Stable Computer Core releases
 
@@ -41,7 +41,7 @@ Expect errors, missing menu items or other strange effects. Please test and post
 | 486 (Intel 80486 based PC) | [Releases](https://github.com/TiwazM/z486MEGA65/releases) | [Discord](https://discord.com/channels/719326990221574164/1565889512846921859) | **Only for R6 machines.** Complete 486-PC with Win95/98 capability, still in Beta but very functional |
 | Amiga 600 / 1200 | [Releases](https://github.com/johansmolinski/Megamiga/releases) | [Discord](https://discord.com/channels/719326990221574164/1559245451386167386) | **0.7 currently only for R3, 0.64 and others for R6 only.** Adds OCS and AGA as well as harddrive emulation and Ethernet support. **NEEDS testing** |
 | Amstrad PCW (Joyce) | [Filehost](https://files.mega65.org/?id=ec23a68a-2291-4c0a-af89-4a89cec77311) | _n/a_ | No sources, no forums, so treat with caution, this is both untested and unsupported |
-| Apple Macintosh | _n/a_ | [Discord](https://discord.com/channels/719326990221574164/1564342312233082890) | Early stages |
+| Apple Macintosh (Quadra 800) | [Discord](https://discord.com/channels/719326990221574164/1564342312233082890) | [Issues](https://github.com/TiwazM/MegaMac/issues) | 68040 Level Mac Emulation, **NEEDS testing especially on R3** |
 | Atari XL/XE | [Releases](https://github.com/sho3string/Mega800/releases) | [Issues](https://github.com/sho3string/Mega800/issues) | Very high PAL/NTSC compatibility with XEX, ATR and CRT, incl. Paddle Support, still **NEEDS testing** |
 | BIT 90 | [Filehost](https://files.mega65.org?id=af7fdaa0-0a0b-48b4-a739-2a6a709df86e) | [Issues](https://github.com/cf2342/BIT90-MEGA65/issues) | Very untested and obscure machine |
 | C64 (V6 Beta) | [Docs](https://kugelblitz360.github.io/C64MEGA65DOCS/alphasix.html) | [Issues](https://github.com/MJoergen/C64MEGA65/issues) | Test Version of updated C64 Core with features like Turbo, NTSC, 1581, disk drive support, enhanced compatibility, etc. |

@@ -2,7 +2,7 @@
 
 - URL: https://kugelblitz360.github.io/m65-altcores/game-console-cores.html
 - Published: 2024-07-23T09:27:18.087Z
-- Updated: 2026-12-10T22:09:14.346Z
+- Updated: 2026-12-16T21:51:07.285Z
 - Description: Atari 7800 / 2600 https://en.wikipedia.org/wiki/Atari\_7800 This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems. https://github.com/Mikey351AU/Atari7800\_MEGA65/releases Supports joysticks and paddles, has…
 - Author: Boris Schneider-Johne
 
@@ -15,6 +15,17 @@ This Core plays cartridges for the Atari 7800 and Atari 2600 Video Game Systems.
 https://github.com/Mikey351AU/Atari7800_MEGA65/releases
 
 Supports joysticks and paddles, has issues with CRT displays when the menu is opened. 7600 games require a BIOS file that is not included. Search the Internet for 7800 BIOS (U).rom.
+
+## Atari Lynx
+
+https://en.wikipedia.org/wiki/Atari_Lynx
+
+This Core plays cartridges for the Atari Lynx portable game system.
+
+https://github.com/piso77/Lynx-MEGA65
+
+Supports up to 5-Button-Joysticks. Features 4 "Save State" slots that make a snapshot of the current machine status so you can save and resume games at any state.
+
 
 ## Game Boy / Game Boy Color
 
